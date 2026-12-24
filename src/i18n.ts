@@ -78,7 +78,7 @@ export const ui: Record<Locale, Ui> = {
     ],
     footer: {
       about:
-        'এই ওয়েবসাইটটি একটি স্বাধীন, অলাভজনক পর্যটন ও শিক্ষামূলক তথ্য-গাইড; এটি কেন্দ্রীয় শহীদ মিনার, ঢাকা বিশ্ববিদ্যালয়, বাংলাদেশ সরকার বা কোনো সরকারি প্রতিষ্ঠানের অফিসিয়াল ওয়েবসাইট নয়।',
+        'এই ওয়েবসাইটটি একটি স্বাধীন পর্যটন ও শিক্ষামূলক তথ্য-গাইড; এটি কেন্দ্রীয় শহীদ মিনার, ঢাকা বিশ্ববিদ্যালয়, বাংলাদেশ সরকার বা কোনো সরকারি প্রতিষ্ঠানের অফিসিয়াল ওয়েবসাইট নয়।',
       linksLabel: 'বিষয়শ্রেণী',
       cookieSettings: 'কুকি পছন্দ',
       photoCredit:
@@ -132,7 +132,7 @@ export const ui: Record<Locale, Ui> = {
     ],
     footer: {
       about:
-        'This website is an independent, nonprofit tourism and educational information guide. It is not the official website of the Central Shaheed Minar, the University of Dhaka, the Government of Bangladesh or any public institution.',
+        'This website is an independent tourism and educational information guide. It is not the official website of the Central Shaheed Minar, the University of Dhaka, the Government of Bangladesh or any public institution.',
       linksLabel: 'Sections',
       cookieSettings: 'Cookie preferences',
       photoCredit:

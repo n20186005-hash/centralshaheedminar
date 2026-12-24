@@ -26,7 +26,7 @@ export function organizationSchema() {
     name: 'Central Shaheed Minar Guide',
     url: SITE,
     description:
-      'Independent, unofficial, nonprofit tourism and educational information guide to the Central Shaheed Minar (কেন্দ্রীয় শহীদ মিনার) in Dhaka, Bangladesh.',
+      'Independent, unofficial tourism and educational information guide to the Central Shaheed Minar (কেন্দ্রীয় শহীদ মিনার) in Dhaka, Bangladesh.',
   };
 }
 
